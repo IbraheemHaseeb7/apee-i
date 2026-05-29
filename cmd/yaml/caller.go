@@ -59,7 +59,7 @@ func Hit(fileContents *cmd.Structure, structure cmd.ApiStructure) (cmd.ApiRespon
 	elapsedTime := time.Since(startTime)
 
 	// logging result - function stored in `helper.go`
-	utils.ResponseLogger(structure, res, url, elapsedTime)
+	utils.LogResponse(structure, res, url, elapsedTime)
 	
 	// returning response
 	return cmd.ApiResponse{

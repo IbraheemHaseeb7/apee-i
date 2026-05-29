@@ -10,7 +10,7 @@ import (
 	"github.com/jedib0t/go-pretty/v6/table"
 )
 
-func ResponseLogger(structure cmd.ApiStructure, res *http.Response, url string, elapsedTime time.Duration) {
+func LogResponse(structure cmd.ApiStructure, res *http.Response, url string, elapsedTime time.Duration) {
 
 	t := table.NewWriter()
 	t.SetOutputMirror(os.Stdout)
